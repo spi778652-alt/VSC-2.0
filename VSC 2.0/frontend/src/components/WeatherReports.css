@@ -1,0 +1,166 @@
+/* Add to WeatherReports.css */
+
+/* Location Loading */
+.location-loading {
+  text-align: center;
+  padding: 40px;
+  margin-bottom: 20px;
+}
+
+.location-loading .loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  border-top: 4px solid var(--primary-color);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+/* Current Location */
+.current-location {
+  margin-bottom: 15px;
+}
+
+.location-badge {
+  background: rgba(16, 185, 129, 0.2);
+  border: 1px solid var(--primary-color);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+/* Risk Assessment */
+.risk-assessment {
+  border-left: 4px solid;
+}
+
+.risk-level {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.risk-badge {
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  min-width: 80px;
+  text-align: center;
+}
+
+.risk-description {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Immediate Actions */
+.immediate-actions {
+  border: 2px solid #ef4444;
+  background: rgba(239, 68, 68, 0.05);
+}
+
+.action-item.urgent {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.action-item.urgent .action-icon {
+  color: #ef4444;
+}
+
+/* Crops Grid */
+.crops-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.crop-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.crop-item:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary-color);
+}
+
+.crop-icon {
+  font-size: 1.2rem;
+}
+
+.crop-name {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* Soil Management */
+.soil-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  background: rgba(139, 92, 246, 0.05);
+  border-radius: 8px;
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  margin-bottom: 10px;
+}
+
+.soil-item:last-child {
+  margin-bottom: 0;
+}
+
+.soil-icon {
+  font-size: 1.2rem;
+  margin-top: 2px;
+}
+
+.soil-text {
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+/* Enhanced Weather Grid */
+.weather-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+/* Responsive Updates */
+@media (max-width: 768px) {
+  .weather-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .crops-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .risk-level {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .weather-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .crops-grid {
+    grid-template-columns: 1fr;
+  }
+}

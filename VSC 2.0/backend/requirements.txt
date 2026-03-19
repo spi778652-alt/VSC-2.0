@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+tensorflow==2.18.0   # match the TF version you used; pin to avoid surprises
+pillow
+numpy
+python-multipart
